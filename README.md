@@ -184,4 +184,5 @@ Each project is designed to strengthen problem-solving skills, understand Python
 
 ## 👨‍💻 Author
 
-**Aadi**
+Urja
+
